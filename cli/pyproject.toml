@@ -1,0 +1,27 @@
+[project]
+name = "tinman"
+version = "0.1.0"
+description = "a computer that talks, built from about forty synthesized sounds"
+requires-python = "~=3.12.0"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "rich>=13.7",
+    "sounddevice>=0.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

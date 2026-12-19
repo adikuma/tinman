@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <link rel="icon" href="assets/breadcrumb-dark.svg">
+    <title>tinman</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="logo">
+          <img src="assets/breadcrumb-dark.svg" alt="">
+          <span>tinman</span>
+        </div>
+        <div class="preset">
+          <button type="button" class="prev" aria-label="Previous phrase">
+            <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" /></svg>
+          </button>
+          <input
+            title="English letters · Up to 5 words · 24 characters"
+            value="I still owe you."
+            aria-label="Edit phrase"
+            placeholder="Type a phrase"
+            maxlength="24"
+            autocomplete="off"
+            spellcheck="false"
+            enterkeyhint="go"
+          >
+          <button type="button" class="next" aria-label="Next phrase">
+            <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" /></svg>
+          </button>
+        </div>
+        <div class="transport">
+          <button type="button" class="play" aria-label="Play sentence">
+            <svg aria-hidden="true" viewBox="0 0 16 16"><path d="M3 1L15 8L3 15Z" /></svg>
+          </button>
+          <button
+            type="button"
+            title="Loop phrase or vowel gesture"
+            class="loop"
+            aria-label="Loop"
+            aria-pressed="false"
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+              <path d="M3 11V9Q3 6 6 6H20M16 2L20 6L16 10M21 13V15Q21 18 18 18H4M8 14L4 18L8 22" />
+            </svg>
+          </button>
+          <button type="button" class="reset" title="Reset controls" aria-label="Reset controls">
+            <svg aria-hidden="true" viewBox="0 0 20 20">
+              <path d="M3 3v6h6M3 9a7 7 0 1 1 1.3 5" />
+            </svg>
+          </button>
+        </div>
+      </header>
+      <div class="stage">
+        <section class="tape">
+          <div class="strip">
+            <b>Pitch</b>
+            <span class="time" role="status"></span>
+          </div>
+          <button type="button" class="roll" aria-label="Drag the pitch or tap a sound">
+            <canvas></canvas>
+          </button>
+        </section>
+        <section class="field">
+          <div class="strip">
+            <b>Mouth</b>
+            <span class="hz"></span>
+          </div>
+          <button type="button" class="mouth" aria-label="Hold and slide to play vowels">
+            <canvas></canvas>
+          </button>
+        </section>
+      </div>
+      <div class="bank">
+        <button type="button" class="mode" role="switch" aria-label="Vocoder" aria-checked="false">
+          <span class="rack">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 72 22"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linejoin="round"
+            >
+              <path class="smooth" d="M1 11 Q8 -5 15 11 T29 11" />
+              <path class="saw" d="M43 18 L56 4 V18 L70 4 V18" />
+            </svg>
+            <span class="lever"></span>
+          </span>
+          <span>Vocoder</span>
+        </button>
+      </div>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

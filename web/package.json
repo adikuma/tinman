@@ -1,0 +1,12 @@
+{
+  "name": "tinman-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "lint": "biome check engine audio ui main.js session.js state.js settings.js build.js style.css index.html"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11"
+  }
+}

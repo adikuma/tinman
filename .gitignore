@@ -1,0 +1,21 @@
+# python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# web
+web/node_modules/
+web/dist/
+
+# saved sounds from the cli
+cli/outputs/
+
+# kept on this machine only
+cli/tests/
+web/tests/
+web/experiments/
+
+# vercel and secrets
+.vercel/
+.env*
