@@ -78,3 +78,5 @@ function frame(now) {
 
 choose(0)
 requestAnimationFrame(frame)
+// everything is built, so show it all at once
+requestAnimationFrame(() => document.body.classList.add("ready"))

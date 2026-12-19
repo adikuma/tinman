@@ -117,6 +117,7 @@ export function draw({ score, settings, hand, gesture, selectedPoint, message, i
           : "—"),
   )
   if (!idle) return
+  mouthContext.canvas.classList.add("shown")
   // nothing is playing, so show the resting shape
   if (!pts?.length) {
     const a = 0.09 + 0.09 * Math.sin(t * 0.9),
@@ -179,6 +180,7 @@ export function draw({ score, settings, hand, gesture, selectedPoint, message, i
     return
   const [W, H] = fit(pitchContext, roll)
   if (!W || H < 35) return
+  if (score) pitchContext.canvas.classList.add("shown")
   previousScore = score
   previousPoint = selectedPoint
   wasPlaying = Boolean(playing)
